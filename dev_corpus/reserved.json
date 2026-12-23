@@ -1,0 +1,12 @@
+[
+ {"id": "moneydata", "role": "reserved_evaluation", "access": "metadata_only",
+  "name": "MoneyData (Laramee et al., Mendeley Data dnxtg6n4rv v1)", "licence": "CC BY 4.0",
+  "sha256": "716eaf9ad4a3cf60dc9c9c8a20ed9a917c545a1b5f139f40ed91d2104faa3ff7",
+  "url_patterns": ["data.mendeley.com/datasets/dnxtg6n4rv", "laramee26openBankTransactionData"],
+  "location": "outside the project, in IncomeStreamForecaster-quarantine/moneydata",
+  "reason": "frozen evaluation slice E1; descriptions must not reach classifier development"},
+ {"id": "dodatathings-v2", "role": "reserved_evaluation", "access": "none",
+  "name": "DoDataThings us-bank-transaction-categories-v2 and mirrors", "licence": "unverified",
+  "url_patterns": ["DoDataThings/us-bank-transaction-categories-v2", "kaifkazi13/us-bank-transaction-categories-v2"],
+  "reason": "description vocabulary reserved for the independent evaluation generator E2; never downloaded in development"}
+]

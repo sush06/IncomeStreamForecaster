@@ -1,0 +1,12 @@
+{
+ "sources": 15,
+ "transactions": 635,
+ "labels": 208,
+ "dropped": [
+  {
+   "source_id": "plaid:assets/assets_credit_categories",
+   "transaction_id": "a0-checking-t218",
+   "reason": "zero amount"
+  }
+ ]
+}

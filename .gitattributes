@@ -1,0 +1,7 @@
+# Locked files must retain their original bytes under core.autocrlf.
+* -text
+*.py diff=python
+*.md diff=markdown
+*.yml text eol=lf
+*.toml text eol=lf
+uv.lock text eol=lf

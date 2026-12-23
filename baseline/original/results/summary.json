@@ -1,0 +1,385 @@
+{
+  "config": {
+    "seed": 21427,
+    "stress_seed": 97133,
+    "consumers": 10000,
+    "development_end": 6000,
+    "calibration_end": 8000,
+    "months": 18,
+    "standard": {
+      "jitter": 0.12,
+      "miss": 0.025,
+      "partial": 0.04,
+      "stop": 0.09
+    },
+    "stress": {
+      "jitter": 0.38,
+      "miss": 0.13,
+      "partial": 0.16,
+      "stop": 0.32
+    }
+  },
+  "cuts": {
+    "dev": [
+      276,
+      306,
+      336
+    ],
+    "calibration": [
+      366,
+      396,
+      426
+    ],
+    "test": [
+      456,
+      486,
+      516
+    ]
+  },
+  "generator": "e4dfc4151e3d7002958c2d8c3940faa0ae16b2d44e7fec2d999456fccccfc3ea",
+  "fixture_rows": 139,
+  "code": {
+    "data.py": "e4dfc4151e3d7002958c2d8c3940faa0ae16b2d44e7fec2d999456fccccfc3ea",
+    "evaluate.py": "20711db97fdab9218cab9fbb27d13a74ce6011658530daacc9e9de2273768545",
+    "forecast.py": "d858601a0b247e1f38f84c58b398e4373d88bddeff2abf2baca8d6ec0e12e3be",
+    "run.py": "7acf2b6fdde267e5661d9033825ba771ab696b76bc6fc0e2df9b6bcf5aa31250",
+    "test_data.py": "8832b0b6b744c2d4201d8b3559e59e568dc57ef25d39477e5c59fc281aab6cf0",
+    "test_eval.py": "f3eb97e56ca909ff2d42ac4a8600996e4a6aae21cf8f85b467a910db8e215325",
+    "test_forecast.py": "aaffd8dc4d792010834a9f1796d0eb26778508271160754ae14cf9808d806a8a"
+  },
+  "baseline": "rate90",
+  "dev_mae": {
+    "last30": 1052.0138515432739,
+    "rate90": 932.2376052515335,
+    "stream": 860.826914094554,
+    "oracle_stream": 860.826914094554
+  },
+  "offsets": {
+    "last30": [
+      -2524.1900000000005,
+      2608.408
+    ],
+    "rate90": [
+      -1501.288,
+      2572.863999999999
+    ],
+    "stream": [
+      -1409.946,
+      2455.752
+    ],
+    "oracle_stream": [
+      -1409.946,
+      2455.752
+    ]
+  },
+  "standard": {
+    "delta": -66.02063081892457,
+    "ci": [
+      -80.49961156366453,
+      -51.40864842369774
+    ],
+    "extraction": {
+      "all": {
+        "transactions": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            120563,
+            120563,
+            120563
+          ]
+        },
+        "dollars": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            10456320797,
+            10456320797,
+            10456320797
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            3033077,
+            3033077,
+            3033077
+          ]
+        }
+      },
+      "salary": {
+        "transactions": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            20424,
+            20424,
+            20424
+          ]
+        },
+        "dollars": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            3204276784,
+            3204276784,
+            3204276784
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            443282,
+            443282,
+            443282
+          ]
+        }
+      },
+      "gig": {
+        "transactions": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            38563,
+            38563,
+            38563
+          ]
+        },
+        "dollars": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            1900789533,
+            1900789533,
+            1900789533
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            1023798,
+            1023798,
+            1023798
+          ]
+        }
+      },
+      "mixed": {
+        "transactions": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            61576,
+            61576,
+            61576
+          ]
+        },
+        "dollars": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            5351254480,
+            5351254480,
+            5351254480
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            1565997,
+            1565997,
+            1565997
+          ]
+        }
+      },
+      "short": {
+        "transactions": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            4023,
+            4023,
+            4023
+          ]
+        },
+        "dollars": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            370062803,
+            370062803,
+            370062803
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            12659,
+            12659,
+            12659
+          ]
+        }
+      }
+    }
+  },
+  "stress": {
+    "delta": 59.957381583933305,
+    "ci": [
+      45.93491093835242,
+      73.7007887930299
+    ],
+    "extraction": {
+      "all": {
+        "transactions": {
+          "precision": 0.8945770750988142,
+          "recall": 0.6330286519808017,
+          "counts": [
+            56582,
+            63250,
+            89383
+          ]
+        },
+        "dollars": {
+          "precision": 0.9119207061397402,
+          "recall": 0.6533306910810901,
+          "counts": [
+            5146583990,
+            5643674889,
+            7877456333
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            691500,
+            691500,
+            691500
+          ]
+        }
+      },
+      "salary": {
+        "transactions": {
+          "precision": 0.8363314254565276,
+          "recall": 0.6752489409693568,
+          "counts": [
+            12274,
+            14676,
+            18177
+          ]
+        },
+        "dollars": {
+          "precision": 0.9101775942973906,
+          "recall": 0.6763485016526097,
+          "counts": [
+            1811601906,
+            1990382885,
+            2678503614
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            161878,
+            161878,
+            161878
+          ]
+        }
+      },
+      "gig": {
+        "transactions": {
+          "precision": 0.8835309468429114,
+          "recall": 0.6065822784810126,
+          "counts": [
+            15574,
+            17627,
+            25675
+          ]
+        },
+        "dollars": {
+          "precision": 0.8312346818739024,
+          "recall": 0.6046370257998273,
+          "counts": [
+            759933759,
+            914222873,
+            1256842910
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            179782,
+            179782,
+            179782
+          ]
+        }
+      },
+      "mixed": {
+        "transactions": {
+          "precision": 0.9284906452967977,
+          "recall": 0.6310865124859986,
+          "counts": [
+            28734,
+            30947,
+            45531
+          ]
+        },
+        "dollars": {
+          "precision": 0.9401180480829565,
+          "recall": 0.6532157777850475,
+          "counts": [
+            2575048325,
+            2739069131,
+            3942109809
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            349840,
+            349840,
+            349840
+          ]
+        }
+      },
+      "short": {
+        "transactions": {
+          "precision": 0.8991799324650265,
+          "recall": 0.6273981824301582,
+          "counts": [
+            1864,
+            2073,
+            2971
+          ]
+        },
+        "dollars": {
+          "precision": 0.9204870842585116,
+          "recall": 0.63622531887023,
+          "counts": [
+            179611713,
+            195126815,
+            282308339
+          ]
+        },
+        "pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "counts": [
+            2980,
+            2980,
+            2980
+          ]
+        }
+      }
+    }
+  },
+  "decision": "rate90",
+  "seconds": 50.893794999999955
+}

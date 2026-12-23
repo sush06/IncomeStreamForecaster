@@ -1,0 +1,201 @@
+{
+ "checks": {
+  "fixtures": {
+   "errors": [],
+   "ok": true
+  },
+  "generator": {
+   "errors": [],
+   "ok": true
+  },
+  "isolation": {
+   "errors": [],
+   "ok": true
+  },
+  "label_coverage": {
+   "errors": [],
+   "ok": true
+  },
+  "labels_valid": {
+   "errors": [],
+   "ok": true
+  },
+  "protection": {
+   "errors": [],
+   "ok": true
+  },
+  "rebuild": {
+   "errors": [],
+   "ok": true
+  },
+  "reserved_urls": {
+   "errors": [],
+   "ok": true
+  },
+  "roles": {
+   "errors": [],
+   "ok": true
+  },
+  "source_files": {
+   "errors": [],
+   "ok": true
+  },
+  "sources_valid": {
+   "errors": [],
+   "ok": true
+  },
+  "transactions_valid": {
+   "errors": [],
+   "ok": true
+  }
+ },
+ "generator": {
+  "consumers_per_suite": 200,
+  "suites": {
+   "standard": {
+    "inflow_templates": 11,
+    "inflows": 27197,
+    "labels": {
+     "gig_payout": 11643,
+     "loan_credit_proceeds": 340,
+     "payroll": 6366,
+     "refund_return": 332,
+     "reversal_correction": 357,
+     "transfer_own_account": 8159
+    },
+    "transactions": 42797
+   },
+   "stress": {
+    "inflow_templates": 14,
+    "inflows": 26314,
+    "labels": {
+     "gig_payout": 9652,
+     "payroll": 4604,
+     "refund_return": 1066,
+     "reversal_correction": 1085,
+     "transfer_own_account": 9907
+    },
+    "transactions": 41914
+   }
+  }
+ },
+ "overlap": {
+  "plaid_source_pairs": 55,
+  "plaid_source_pairs_sharing_templates": 15,
+  "plaid_sources_with_inflows": 11,
+  "plaid_vs_generator": {
+   "dev_templates": 89,
+   "eval_templates": 15,
+   "near_duplicates": 1,
+   "ok": false,
+   "shared_consumers": 0,
+   "shared_families": 1,
+   "shared_payers": 0,
+   "shared_templates": 1,
+   "temporal_ok": false
+  }
+ },
+ "plaid": {
+  "accounts": 20,
+  "ambiguity_reasons": {
+   "conflicting_signals": 8,
+   "generic_description": 9,
+   "p2p_unknown_relationship": 1,
+   "unknown_counterparty": 4
+  },
+  "canonical_payers": 17,
+  "channels": {
+   "ach": 127,
+   "card_settlement": 12,
+   "cash": 1,
+   "check": 1,
+   "internal": 37,
+   "other": 7,
+   "p2p": 2,
+   "unknown": 14,
+   "wallet": 2,
+   "wire": 5
+  },
+  "confidence": {
+   "high": 172,
+   "low": 2,
+   "medium": 34
+  },
+  "consumers": 15,
+  "date_range": [
+   "2024-11-23",
+   "2026-11-30"
+  ],
+  "depository_inflows": 208,
+  "dropped_rows": 1,
+  "evidence": {
+   "description": 80,
+   "fixture_design": 128
+  },
+  "groups": {
+   "earned": 91,
+   "non_earned_income": 48,
+   "not_income": 47,
+   "undetermined": 22
+  },
+  "inflow_template_families": 89,
+  "inflow_templates": 89,
+  "labelled_inflows": 208,
+  "labels": {
+   "ambiguous": 22,
+   "benefits_other_government": 1,
+   "benefits_social_security": 13,
+   "benefits_unemployment": 10,
+   "cash_check_deposit": 2,
+   "earned_wage_advance": 8,
+   "freelance_payment": 1,
+   "gig_payout": 39,
+   "investment_income": 15,
+   "loan_credit_proceeds": 6,
+   "owner_draw": 6,
+   "payroll": 45,
+   "refund_return": 4,
+   "reversal_correction": 2,
+   "support_payment": 9,
+   "tax_refund": 4,
+   "transfer_own_account": 21
+  },
+  "populations": {
+   "business": {
+    "groups": {
+     "not_income": 5,
+     "undetermined": 2
+    },
+    "labelled_inflows": 7,
+    "sources": 2,
+    "transactions": 40
+   },
+   "consumer": {
+    "groups": {
+     "earned": 91,
+     "non_earned_income": 48,
+     "not_income": 42,
+     "undetermined": 20
+    },
+    "labelled_inflows": 201,
+    "sources": 13,
+    "transactions": 595
+   }
+  },
+  "sources": 15,
+  "streams": 39,
+  "transactions": 635
+ },
+ "reserved": [
+  {
+   "access": "metadata_only",
+   "id": "moneydata",
+   "role": "reserved_evaluation"
+  },
+  {
+   "access": "none",
+   "id": "dodatathings-v2",
+   "role": "reserved_evaluation"
+  }
+ ]
+}

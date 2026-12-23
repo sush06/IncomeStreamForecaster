@@ -1,0 +1,17 @@
+{
+ "corpus": "development",
+ "plaid_repository": "https://github.com/plaid/sandbox-custom-users",
+ "plaid_commit": "1da4b09a62929bd7b9e603644de64110851f11d4",
+ "retrieved_on": "2026-12-22",
+ "annotator": "annotator-1",
+ "annotation_method": "Claude-assisted labels, no independent review documented",
+ "not_imported": {
+  "blank_template_custom_sandbox_user.json": "template; its account has no type",
+  "income/payroll_income_custom_user.json": "payroll-income object only, no bank transactions",
+  "income/document_income/*.json": "document-income fixtures, no bank transactions",
+  "auth/*.json, identity/*.json": "no transactions",
+  "investments/brokerage_custom_user.json": "investment transactions, outside the depository schema",
+  "liabilities/student_loan_custom_user.json": "no transactions",
+  "income/transactions+inflow_custom_user.json inflow_model": "Sandbox generates these server-side; only the two static transactions are imported"
+ }
+}

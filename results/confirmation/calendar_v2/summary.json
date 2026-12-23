@@ -1,0 +1,713 @@
+{
+  "protocol": "calendar_v2",
+  "document": "docs/calendar-v2-confirmatory-protocol.md",
+  "document_sha256": "dca78414e0fea839db8a51330dae85cba79b8a93f0df4e1f7c1b695bf5bb9a01",
+  "seeds": [
+    2787855,
+    2468733
+  ],
+  "candidate": "calendar_v2",
+  "comparator": "calendar",
+  "gig_margin": 25.0,
+  "code": {
+    "calendar2.py": "3516da0009d001c12849a5c62a639ca6e197f945438839d596af9e0443c2c972",
+    "data.py": "e4dfc4151e3d7002958c2d8c3940faa0ae16b2d44e7fec2d999456fccccfc3ea",
+    "diagnose.py": "e70ee54769f9dceb7175c04d123281b1efca9ed6eea8749dd0ef1307ab23d031",
+    "evaluate.py": "acb7066b9f25ff36cd397be60451f1c0402eaf461842bc5ec44d50a8ef73f250",
+    "forecast.py": "4ff972be6997026c37fe1314704d123343a7bcfbcdf3b583c5d19f3de940e86b",
+    "forecast2.py": "51656b92d697ce14bb3b5a993b0144ff1d31bd392f75b365c0f050e72f3612f1",
+    "run.py": "f24bb8041baace6dd40a2b3e7b875aff4f22b3dfc3250ce0d4aa790f8be5a220",
+    "run_confirm.py": "57b7af3c6ddc5f3c0124a0dba2d712ea45a1b29e3b2cf05c425328b23e0801da",
+    "run_stage2.py": "f4a1b3e3503b080a3d85d4a4059fcda49d29e559290d62eb03d9d0f12d679b90",
+    "test_calendar2.py": "1fa0706175efd6a21796ee2f6ebb48e2131d41c37203ee402b89fa357aef3818",
+    "test_data.py": "8832b0b6b744c2d4201d8b3559e59e568dc57ef25d39477e5c59fc281aab6cf0",
+    "test_diagnose.py": "f1ee9af18709ce9880a1a1e46cfc381cd8a084c8c7363d9a7e1be19218a6bee4",
+    "test_eval.py": "350a5994aeb3ea7cadd5525880caa576d93f9e13165efd2ebcbe21d4c3338479",
+    "test_forecast.py": "aaffd8dc4d792010834a9f1796d0eb26778508271160754ae14cf9808d806a8a",
+    "test_forecast2.py": "305933240f36cd924b411dd8006720ec3b8f2118ebf0d47d714cbe143ab13ce9",
+    "test_regression.py": "c0d8cdc7199ec2804cc3e767a6c42c001202eece5865787f88fd7604706d9a56",
+    "test_run_confirm.py": "8e26f1c0eaa05c25cc521746ebbe5d3cc6276df2968edc29bbdc2c7192a70ee3",
+    "test_run_stage2.py": "925e0767cfa1ecc7162e6bf82f96f514dd760c9a4f06a18519c522817b9f117c"
+  },
+  "revised_tag_rule": "calendar_v2",
+  "primary": {
+    "delta": -0.5838255924170617,
+    "ci": [
+      -1.3165554435221205,
+      0.0
+    ],
+    "windows": 5275,
+    "consumers": 1989,
+    "changed_windows": 3
+  },
+  "gig_only": {
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "windows": 1760,
+    "consumers": 663,
+    "changed_windows": 0
+  },
+  "outcome": {
+    "success": false,
+    "gig_non_inferior": true,
+    "adopt": false,
+    "conclusion": "inconclusive"
+  },
+  "secondary_unflagged_salaried": {
+    "delta": -0.9302112163146395,
+    "ci": [
+      -2.8423887240356085,
+      0.0
+    ],
+    "windows": 1373,
+    "consumers": 626,
+    "changed_windows": 1,
+    "met": false
+  },
+  "contrasts": {
+    "standard|true|overall|calendar_v2-calendar": {
+      "delta": -0.5838255924170617,
+      "ci": [
+        -1.3165554435221205,
+        0.0
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 3
+    },
+    "standard|true|overall|calendar_v2-rate90": {
+      "delta": -202.0865838862559,
+      "ci": [
+        -226.58208360975453,
+        -177.99045921266912
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 2729
+    },
+    "standard|true|overall|original-rate90": {
+      "delta": -60.829317535545016,
+      "ci": [
+        -75.84091273509553,
+        -46.17764278699297
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 2067
+    },
+    "standard|true|overall|calendar_v2-original": {
+      "delta": -141.25726635071092,
+      "ci": [
+        -161.90447402975346,
+        -121.9151413508915
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 1009
+    },
+    "standard|true|unflagged_salaried|calendar_v2-calendar": {
+      "delta": -0.9302112163146395,
+      "ci": [
+        -2.8423887240356085,
+        0.0
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 1
+    },
+    "standard|true|unflagged_salaried|calendar_v2-rate90": {
+      "delta": -419.0242607428988,
+      "ci": [
+        -470.52229649911175,
+        -371.34478854351056
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 847
+    },
+    "standard|true|unflagged_salaried|original-rate90": {
+      "delta": -164.8776474872542,
+      "ci": [
+        -194.60337264065453,
+        -136.58693315645635
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 547
+    },
+    "standard|true|unflagged_salaried|calendar_v2-original": {
+      "delta": -254.1466132556446,
+      "ci": [
+        -299.2953190232047,
+        -206.85303811640594
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 389
+    },
+    "standard|true|interruption|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 0
+    },
+    "standard|true|interruption|calendar_v2-rate90": {
+      "delta": 513.7130256410256,
+      "ci": [
+        362.52711559932595,
+        669.6014658882019
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 130
+    },
+    "standard|true|interruption|original-rate90": {
+      "delta": 411.11051282051284,
+      "ci": [
+        279.7285130269575,
+        550.69420125
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 94
+    },
+    "standard|true|interruption|calendar_v2-original": {
+      "delta": 102.60251282051284,
+      "ci": [
+        29.31192792015174,
+        187.131557629143
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 61
+    },
+    "standard|true|gig_only|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 0
+    },
+    "standard|true|gig_only|calendar_v2-rate90": {
+      "delta": 13.626465909090905,
+      "ci": [
+        5.851882925218894,
+        22.223497140013958
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 207
+    },
+    "standard|true|gig_only|original-rate90": {
+      "delta": 13.626465909090905,
+      "ci": [
+        5.851882925218894,
+        22.223497140013958
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 207
+    },
+    "standard|true|gig_only|calendar_v2-original": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 0
+    },
+    "standard|inferred|overall|calendar_v2-calendar": {
+      "delta": -0.5838255924170617,
+      "ci": [
+        -1.3165554435221205,
+        0.0
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 3
+    },
+    "standard|inferred|overall|calendar_v2-rate90": {
+      "delta": -202.0865838862559,
+      "ci": [
+        -226.58208360975453,
+        -177.99045921266912
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 2729
+    },
+    "standard|inferred|overall|original-rate90": {
+      "delta": -60.829317535545016,
+      "ci": [
+        -75.84091273509553,
+        -46.17764278699297
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 2067
+    },
+    "standard|inferred|overall|calendar_v2-original": {
+      "delta": -141.25726635071092,
+      "ci": [
+        -161.90447402975346,
+        -121.9151413508915
+      ],
+      "windows": 5275,
+      "consumers": 1989,
+      "changed_windows": 1009
+    },
+    "standard|inferred|unflagged_salaried|calendar_v2-calendar": {
+      "delta": -0.9302112163146395,
+      "ci": [
+        -2.8423887240356085,
+        0.0
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 1
+    },
+    "standard|inferred|unflagged_salaried|calendar_v2-rate90": {
+      "delta": -419.0242607428988,
+      "ci": [
+        -470.52229649911175,
+        -371.34478854351056
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 847
+    },
+    "standard|inferred|unflagged_salaried|original-rate90": {
+      "delta": -164.8776474872542,
+      "ci": [
+        -194.60337264065453,
+        -136.58693315645635
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 547
+    },
+    "standard|inferred|unflagged_salaried|calendar_v2-original": {
+      "delta": -254.1466132556446,
+      "ci": [
+        -299.2953190232047,
+        -206.85303811640594
+      ],
+      "windows": 1373,
+      "consumers": 626,
+      "changed_windows": 389
+    },
+    "standard|inferred|interruption|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 0
+    },
+    "standard|inferred|interruption|calendar_v2-rate90": {
+      "delta": 513.7130256410256,
+      "ci": [
+        362.52711559932595,
+        669.6014658882019
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 130
+    },
+    "standard|inferred|interruption|original-rate90": {
+      "delta": 411.11051282051284,
+      "ci": [
+        279.7285130269575,
+        550.69420125
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 94
+    },
+    "standard|inferred|interruption|calendar_v2-original": {
+      "delta": 102.60251282051284,
+      "ci": [
+        29.31192792015174,
+        187.131557629143
+      ],
+      "windows": 195,
+      "consumers": 114,
+      "changed_windows": 61
+    },
+    "standard|inferred|gig_only|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 0
+    },
+    "standard|inferred|gig_only|calendar_v2-rate90": {
+      "delta": 13.626465909090905,
+      "ci": [
+        5.851882925218894,
+        22.223497140013958
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 207
+    },
+    "standard|inferred|gig_only|original-rate90": {
+      "delta": 13.626465909090905,
+      "ci": [
+        5.851882925218894,
+        22.223497140013958
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 207
+    },
+    "standard|inferred|gig_only|calendar_v2-original": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 1760,
+      "consumers": 663,
+      "changed_windows": 0
+    },
+    "stress|true|overall|calendar_v2-calendar": {
+      "delta": -0.46950517836593797,
+      "ci": [
+        -1.2837921294734755,
+        0.0
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 2
+    },
+    "stress|true|overall|calendar_v2-rate90": {
+      "delta": -32.571971614883005,
+      "ci": [
+        -47.46053994563733,
+        -17.771164207086937
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 935
+    },
+    "stress|true|overall|original-rate90": {
+      "delta": -21.431557345607974,
+      "ci": [
+        -34.31803057197446,
+        -9.33466943828846
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 727
+    },
+    "stress|true|overall|calendar_v2-original": {
+      "delta": -11.14041426927503,
+      "ci": [
+        -19.291488039371746,
+        -2.308147806869971
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 263
+    },
+    "stress|true|unflagged_salaried|calendar_v2-calendar": {
+      "delta": -1.3929816513761468,
+      "ci": [
+        -4.224239324277317,
+        0.0
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 1
+    },
+    "stress|true|unflagged_salaried|calendar_v2-rate90": {
+      "delta": -157.60854740061163,
+      "ci": [
+        -197.71909930350853,
+        -121.82465813295917
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 252
+    },
+    "stress|true|unflagged_salaried|original-rate90": {
+      "delta": -125.54989296636084,
+      "ci": [
+        -160.93688098647178,
+        -93.17018707093821
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 185
+    },
+    "stress|true|unflagged_salaried|calendar_v2-original": {
+      "delta": -32.05865443425076,
+      "ci": [
+        -51.643885126519436,
+        -14.005716263253998
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 77
+    },
+    "stress|true|interruption|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 0
+    },
+    "stress|true|interruption|calendar_v2-rate90": {
+      "delta": 77.36764525993885,
+      "ci": [
+        28.590827686015864,
+        129.6078138059701
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 141
+    },
+    "stress|true|interruption|original-rate90": {
+      "delta": 35.86639143730889,
+      "ci": [
+        0.4476904349039423,
+        72.49707595720716
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 83
+    },
+    "stress|true|interruption|calendar_v2-original": {
+      "delta": 41.501253822629955,
+      "ci": [
+        9.194849227886056,
+        77.89829657859076
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 70
+    },
+    "stress|true|gig_only|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 0
+    },
+    "stress|true|gig_only|calendar_v2-rate90": {
+      "delta": 27.11982603815937,
+      "ci": [
+        16.810905985055527,
+        38.825514847250915
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 86
+    },
+    "stress|true|gig_only|original-rate90": {
+      "delta": 27.11982603815937,
+      "ci": [
+        16.810905985055527,
+        38.825514847250915
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 86
+    },
+    "stress|true|gig_only|calendar_v2-original": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 0
+    },
+    "stress|inferred|overall|calendar_v2-calendar": {
+      "delta": -0.4290640583045648,
+      "ci": [
+        -1.2977774679156997,
+        0.17688565307434095
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 3
+    },
+    "stress|inferred|overall|calendar_v2-rate90": {
+      "delta": 55.07625623321825,
+      "ci": [
+        40.17226950426992,
+        70.19238666866964
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 2109
+    },
+    "stress|inferred|overall|original-rate90": {
+      "delta": 66.1078039892597,
+      "ci": [
+        51.73847313316303,
+        80.42726881592203
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 2027
+    },
+    "stress|inferred|overall|calendar_v2-original": {
+      "delta": -11.031547756041428,
+      "ci": [
+        -17.852434809380647,
+        -4.530429336529035
+      ],
+      "windows": 5214,
+      "consumers": 1989,
+      "changed_windows": 159
+    },
+    "stress|inferred|unflagged_salaried|calendar_v2-calendar": {
+      "delta": -1.3929816513761468,
+      "ci": [
+        -4.224239324277317,
+        0.0
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 1
+    },
+    "stress|inferred|unflagged_salaried|calendar_v2-rate90": {
+      "delta": -28.077821100917426,
+      "ci": [
+        -65.0862832892814,
+        5.10049056988704
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 497
+    },
+    "stress|inferred|unflagged_salaried|original-rate90": {
+      "delta": -0.2326146788990737,
+      "ci": [
+        -35.75577928276472,
+        30.8993813727831
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 466
+    },
+    "stress|inferred|unflagged_salaried|calendar_v2-original": {
+      "delta": -27.845206422018347,
+      "ci": [
+        -48.91461124524654,
+        -11.368353145285944
+      ],
+      "windows": 1308,
+      "consumers": 602,
+      "changed_windows": 45
+    },
+    "stress|inferred|interruption|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 0
+    },
+    "stress|inferred|interruption|calendar_v2-rate90": {
+      "delta": 5.022262996941892,
+      "ci": [
+        -50.32120846872678,
+        59.18262904817608
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 297
+    },
+    "stress|inferred|interruption|original-rate90": {
+      "delta": -8.478241590214068,
+      "ci": [
+        -57.23891995811498,
+        40.26906547365544
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 284
+    },
+    "stress|inferred|interruption|calendar_v2-original": {
+      "delta": 13.50050458715596,
+      "ci": [
+        -7.71976515811529,
+        37.423342493325805
+      ],
+      "windows": 654,
+      "consumers": 382,
+      "changed_windows": 26
+    },
+    "stress|inferred|gig_only|calendar_v2-calendar": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 0
+    },
+    "stress|inferred|gig_only|calendar_v2-rate90": {
+      "delta": 60.83272727272727,
+      "ci": [
+        49.48384337046892,
+        71.69987889411371
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 587
+    },
+    "stress|inferred|gig_only|original-rate90": {
+      "delta": 60.67473625140292,
+      "ci": [
+        49.32480928779738,
+        71.73288828808946
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 586
+    },
+    "stress|inferred|gig_only|calendar_v2-original": {
+      "delta": 0.1579910213243547,
+      "ci": [
+        -0.17751641230995943,
+        0.6355197629332058
+      ],
+      "windows": 1782,
+      "consumers": 678,
+      "changed_windows": 3
+    }
+  },
+  "seconds": 51.07139409999945
+}

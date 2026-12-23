@@ -1,0 +1,115 @@
+{
+  "request_id": "syn-req-000125",
+  "cutoff": "2025-03-14",
+  "sign_convention": "inflow_positive",
+  "currency": "USD",
+  "models": {
+    "classifier": "rule-identify@1",
+    "grouper": "template@1",
+    "forecaster": "rate90@1"
+  },
+  "consumer": {
+    "consumer_ref": "syn-c-0001",
+    "accounts": [
+      {
+        "account_ref": "chk-1",
+        "account_type": "depository",
+        "account_subtype": "checking",
+        "population": "business",
+        "observed_from": "2024-09-01",
+        "gaps": []
+      },
+      {
+        "account_ref": "sav-1",
+        "account_type": "depository",
+        "account_subtype": "savings",
+        "population": "business",
+        "observed_from": "2024-09-01",
+        "gaps": []
+      }
+    ]
+  },
+  "transactions": [
+    {
+      "account_ref": "chk-1",
+      "transaction_ref": "t-001",
+      "revision": 0,
+      "available_on": "2025-02-14",
+      "posted_on": "2025-02-14",
+      "transacted_on": null,
+      "amount_cents": 241250,
+      "description": "PAYROLL BLUEFIN LOGISTICS",
+      "status": "posted"
+    },
+    {
+      "account_ref": "chk-1",
+      "transaction_ref": "t-002",
+      "revision": 0,
+      "available_on": "2025-02-28",
+      "posted_on": "2025-02-28",
+      "transacted_on": null,
+      "amount_cents": 241250,
+      "description": "PAYROLL BLUEFIN LOGISTICS",
+      "status": "posted"
+    },
+    {
+      "account_ref": "chk-1",
+      "transaction_ref": "t-003",
+      "revision": 0,
+      "available_on": "2025-03-03",
+      "posted_on": "2025-03-03",
+      "transacted_on": null,
+      "amount_cents": 18640,
+      "description": "GIGRIDE PAYOUT 0303",
+      "status": "posted"
+    },
+    {
+      "account_ref": "chk-1",
+      "transaction_ref": "t-004",
+      "revision": 0,
+      "available_on": "2025-03-05",
+      "posted_on": "2025-03-05",
+      "transacted_on": null,
+      "amount_cents": 50000,
+      "description": "TRANSFER FROM SAV-1",
+      "status": "posted"
+    },
+    {
+      "account_ref": "sav-1",
+      "transaction_ref": "t-005",
+      "revision": 0,
+      "available_on": "2025-03-05",
+      "posted_on": "2025-03-05",
+      "transacted_on": null,
+      "amount_cents": -50000,
+      "description": "TRANSFER TO CHK-1",
+      "status": "posted"
+    },
+    {
+      "account_ref": "chk-1",
+      "transaction_ref": "t-006",
+      "revision": 0,
+      "available_on": "2025-03-13",
+      "posted_on": null,
+      "transacted_on": "2025-03-13",
+      "amount_cents": 241250,
+      "description": "PAYROLL BLUEFIN LOGISTICS",
+      "status": "pending"
+    },
+    {
+      "account_ref": "chk-1",
+      "transaction_ref": "t-007",
+      "revision": 0,
+      "available_on": "2025-03-21",
+      "posted_on": "2025-03-21",
+      "transacted_on": null,
+      "amount_cents": 99999,
+      "description": "SYNTHETIC FUTURE ROW",
+      "status": "posted"
+    }
+  ],
+  "options": {
+    "include_explanations": true,
+    "allow_short_history": false
+  }
+}

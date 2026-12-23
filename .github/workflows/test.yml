@@ -1,0 +1,36 @@
+name: Tests
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install locked environment
+        run: |
+          python -m pip install uv==0.14.0
+          uv sync --locked --python 3.11
+          uv pip check
+      - name: Check exported requirements
+        run: uv export --locked --no-emit-project --no-hashes --no-header --output-file requirements.txt
+      - name: Run unit, benchmark and API tests
+        run: uv run --locked python -m pytest -q
+      - name: Audit development data
+        run: uv run --locked income-audit
+      - name: Check for changes to tracked inputs
+        run: git diff --exit-code
+      - name: Build wheel
+        run: uv build --wheel

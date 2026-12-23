@@ -1,0 +1,32 @@
+[build-system]
+requires = ["uv_build==0.14.0"]
+build-backend = "uv_build"
+
+[project]
+name = "income-stream-forecaster"
+version = "0.1.0"
+description = "Reproducible experiments and a local API for 30-day earned-income forecasts"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+dependencies = [
+    "numpy==2.4.6",
+    "scikit-learn==1.9.1",
+    "lightgbm==4.7.0",
+    "fastapi==0.168.4",
+    "pydantic==2.14.4",
+    "uvicorn==0.58.0",
+    "starlette==1.11.2",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "httpx==0.29.0"]
+
+[project.scripts]
+income-api = "income_stream_forecaster.serve_api:main"
+income-audit = "income_stream_forecaster.experiments.audit_dev_data:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["baseline", ".*", "__pycache__"]

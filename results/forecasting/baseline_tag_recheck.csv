@@ -1,0 +1,12 @@
+suite,stage1_tag,corrected_tag,windows
+standard,bonus,bonus,140
+standard,clean,clean,4141
+standard,clean,missed,1
+standard,interruption,interruption,198
+standard,missed,missed,496
+standard,partial,partial,287
+stress,bonus,bonus,14
+stress,clean,clean,4373
+stress,interruption,interruption,675
+stress,missed,missed,175
+stress,partial,partial,41

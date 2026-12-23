@@ -1,0 +1,83 @@
+{
+  "registry_version": 1,
+  "service_version": "0.1.0",
+  "contract_version": "v1",
+  "taxonomy_version": "v1",
+  "note": "Trusted manifest. Expected sha256 values are recorded here when a version is created and are never derived from the files being checked.",
+  "models": [
+    {
+      "id": "rule-identify@1",
+      "role": "classifier",
+      "kind": "rule-identify",
+      "default": true,
+      "status": "champion",
+      "profiles": [
+        "default",
+        "research"
+      ],
+      "code": [
+        {
+          "path": "forecast.py",
+          "module": "income_stream_forecaster.forecast",
+          "sha256": "e925111099c5729f5d27ab9778f3664adea581a0217110656024bfb9611a85d2"
+        }
+      ],
+      "artifact": null,
+      "output": "binary",
+      "provides_probability": false,
+      "abstention_band": null,
+      "trained_on": null,
+      "warnings": []
+    },
+    {
+      "id": "template@1",
+      "role": "grouper",
+      "kind": "template",
+      "default": true,
+      "status": "development",
+      "profiles": [
+        "default",
+        "research"
+      ],
+      "code": [
+        {
+          "path": "leakage.py",
+          "module": "income_stream_forecaster.leakage",
+          "sha256": "1c75a2b31176c386a4a4b0bf4eb48be83e6f7b26873bb6266318750dc94f544d"
+        }
+      ],
+      "artifact": null,
+      "warnings": [
+        "template_may_split_payers"
+      ]
+    },
+    {
+      "id": "rate90@1",
+      "role": "forecaster",
+      "kind": "rate90",
+      "default": true,
+      "status": "champion",
+      "profiles": [
+        "default",
+        "research"
+      ],
+      "code": [
+        {
+          "path": "forecast.py",
+          "module": "income_stream_forecaster.forecast",
+          "sha256": "e925111099c5729f5d27ab9778f3664adea581a0217110656024bfb9611a85d2"
+        },
+        {
+          "path": "data.py",
+          "module": "income_stream_forecaster.data",
+          "sha256": "e4dfc4151e3d7002958c2d8c3940faa0ae16b2d44e7fec2d999456fccccfc3ea"
+        }
+      ],
+      "artifact": null,
+      "interval": {
+        "status": "pending_calibration"
+      },
+      "warnings": []
+    }
+  ]
+}
